@@ -1,5 +1,6 @@
 using TMPro;
 using UnityEngine;
+using System.Collections;
 
 public class CarSceneManager : MonoBehaviour
 {
@@ -9,8 +10,11 @@ public class CarSceneManager : MonoBehaviour
     [SerializeField] private TextMeshProUGUI finalScoreText;
     [SerializeField] private TextMeshProUGUI finalTimeText;
     [SerializeField] private TextMeshProUGUI finalKillsText;
+    [SerializeField] private TextMeshProUGUI restartTimerText;
+    [SerializeField]private float restartDelaySeconds = 10f;
     [SerializeField] private GameObject blackFade;
     [SerializeField] private GameObject finalScoreUI;
+    
 
     [Header("Scoring")]
     [SerializeField] private int pointsPerKill = 100;
@@ -88,5 +92,27 @@ public class CarSceneManager : MonoBehaviour
         finalScoreText.SetText("Final Score: " + finalScore.ToString());
         finalTimeText.SetText("Time: " + Mathf.FloorToInt(elapsedTime / 60).ToString("00") + ":" + Mathf.FloorToInt(elapsedTime % 60).ToString("00"));
         finalKillsText.SetText("Kills: " + kills.ToString());
+
+        StartCoroutine(RestartGame());
+    }
+
+    private IEnumerator RestartGame()
+    {
+        float remainingTime = restartDelaySeconds;
+
+        restartTimerText.gameObject.SetActive(true);
+
+        while (remainingTime > 0f)
+        {
+            int secondsRemaining = Mathf.CeilToInt(remainingTime);
+            restartTimerText.SetText("Restarting in: {0:00}", secondsRemaining);
+
+            yield return null;
+            remainingTime -= Time.unscaledDeltaTime;
+        }
+
+        restartTimerText.SetText("Restarting in: 00");
+
+        UnityEngine.SceneManagement.SceneManager.LoadScene(UnityEngine.SceneManagement.SceneManager.GetActiveScene().name);
     }
 }
