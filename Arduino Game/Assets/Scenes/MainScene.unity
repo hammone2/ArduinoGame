@@ -526,11 +526,11 @@ WheelCollider:
     m_AsymptoteValue: 0.5
     m_Stiffness: 1
   m_SidewaysFriction:
-    m_ExtremumSlip: 0.2
+    m_ExtremumSlip: 0.1
     m_ExtremumValue: 1
     m_AsymptoteSlip: 0.5
-    m_AsymptoteValue: 0.75
-    m_Stiffness: 1
+    m_AsymptoteValue: 1
+    m_Stiffness: 2
   m_IncludeLayers:
     serializedVersion: 2
     m_Bits: 0
@@ -597,11 +597,11 @@ WheelCollider:
     m_AsymptoteValue: 0.5
     m_Stiffness: 1
   m_SidewaysFriction:
-    m_ExtremumSlip: 0.2
+    m_ExtremumSlip: 0.1
     m_ExtremumValue: 1
     m_AsymptoteSlip: 0.5
-    m_AsymptoteValue: 0.75
-    m_Stiffness: 1
+    m_AsymptoteValue: 1
+    m_Stiffness: 2
   m_IncludeLayers:
     serializedVersion: 2
     m_Bits: 0
@@ -1343,9 +1343,9 @@ Rigidbody:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 876741042}
   serializedVersion: 5
-  m_Mass: 1000
+  m_Mass: 2000
   m_LinearDamping: 0
-  m_AngularDamping: 0.05
+  m_AngularDamping: 1.72
   m_CenterOfMass: {x: 0, y: 0, z: 0}
   m_InertiaTensor: {x: 1, y: 1, z: 1}
   m_InertiaRotation: {x: 0, y: 0, z: 0, w: 1}
@@ -1391,11 +1391,11 @@ MonoBehaviour:
   forwardAsymptoteSlip: 0.8
   forwardAsymptoteValue: 0.5
   forwardStiffness: 1
-  sidewaysExtremumSlip: 0.2
+  sidewaysExtremumSlip: 0.1
   sidewaysExtremumValue: 1
   sidewaysAsymptoteSlip: 0.5
-  sidewaysAsymptoteValue: 0.75
-  sidewaysStiffness: 1
+  sidewaysAsymptoteValue: 1
+  sidewaysStiffness: 2
 --- !u!114 &876741048
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -1410,7 +1410,6 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::ArduinoInput
   portName: COM4
   baudRate: 115200
-  steeringMultiplier: 1.5
 --- !u!114 &876741049
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -1427,6 +1426,11 @@ MonoBehaviour:
   brakeAcceleration: 50
   turnSensitivity: 1
   maxSteerAngle: 30
+  rightSensorSteerAngle: -25
+  rightAndCenterSteerAngle: -12
+  centerSensorSteerAngle: 0
+  centerAndLeftSteerAngle: 12
+  leftSensorSteerAngle: 25
   _centerOfMass: {x: 0, y: -0.73, z: 0}
   wheels:
   - wheelModel: {fileID: 1296435759}
@@ -3264,11 +3268,11 @@ WheelCollider:
     m_AsymptoteValue: 0.5
     m_Stiffness: 1
   m_SidewaysFriction:
-    m_ExtremumSlip: 0.2
+    m_ExtremumSlip: 0.1
     m_ExtremumValue: 1
     m_AsymptoteSlip: 0.5
-    m_AsymptoteValue: 0.75
-    m_Stiffness: 1
+    m_AsymptoteValue: 1
+    m_Stiffness: 2
   m_IncludeLayers:
     serializedVersion: 2
     m_Bits: 0
@@ -4225,11 +4229,11 @@ WheelCollider:
     m_AsymptoteValue: 0.5
     m_Stiffness: 1
   m_SidewaysFriction:
-    m_ExtremumSlip: 0.2
+    m_ExtremumSlip: 0.1
     m_ExtremumValue: 1
     m_AsymptoteSlip: 0.5
-    m_AsymptoteValue: 0.75
-    m_Stiffness: 1
+    m_AsymptoteValue: 1
+    m_Stiffness: 2
   m_IncludeLayers:
     serializedVersion: 2
     m_Bits: 0
