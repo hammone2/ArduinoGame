@@ -1,0 +1,18 @@
+fileFormatVersion: 2
+guid: 9bebf1c62a55eee2f197af83c5ab2484
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences: []
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 433348
+  packageName: Velocity Vault - Free Low Poly Car Pack
+  packageVersion: 1.0
+  assetPath: Assets/ZeroFlux/VelocityVault/Scripts/Runtime/VV_SimpleCarController.cs
+  uploadId: 1057636

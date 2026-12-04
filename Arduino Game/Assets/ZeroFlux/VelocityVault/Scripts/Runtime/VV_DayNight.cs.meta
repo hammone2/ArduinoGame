@@ -1,0 +1,18 @@
+fileFormatVersion: 2
+guid: a271572dfbb42ac09a8f073620b11c59
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences: []
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 433348
+  packageName: Velocity Vault - Free Low Poly Car Pack
+  packageVersion: 1.0
+  assetPath: Assets/ZeroFlux/VelocityVault/Scripts/Runtime/VV_DayNight.cs
+  uploadId: 1057636

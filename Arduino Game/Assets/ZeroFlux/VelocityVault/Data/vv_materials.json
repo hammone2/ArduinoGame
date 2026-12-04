@@ -1,0 +1,596 @@
+{
+ "materials": [
+  {
+   "name": "ZF_Brake_Disc",
+   "color": "#6f7278",
+   "metallic": 1.0,
+   "smoothness": 0.6,
+   "emission": 0.0,
+   "alpha": 1.0
+  },
+  {
+   "name": "ZF_Caliper_Red",
+   "color": "#c0131a",
+   "metallic": 0.2,
+   "smoothness": 0.6,
+   "emission": 0.0,
+   "alpha": 1.0
+  },
+  {
+   "name": "ZF_Carbon",
+   "color": "#17181b",
+   "metallic": 0.3,
+   "smoothness": 0.65,
+   "emission": 0.0,
+   "alpha": 1.0
+  },
+  {
+   "name": "ZF_Chrome",
+   "color": "#d8dade",
+   "metallic": 1.0,
+   "smoothness": 0.88,
+   "emission": 0.0,
+   "alpha": 1.0
+  },
+  {
+   "name": "ZF_Fabric",
+   "color": "#1c1d20",
+   "metallic": 0.0,
+   "smoothness": 0.05,
+   "emission": 0.0,
+   "alpha": 1.0
+  },
+  {
+   "name": "ZF_G_Asphalt",
+   "color": "#1f2023",
+   "metallic": 0.0,
+   "smoothness": 0.1,
+   "emission": 0.0,
+   "alpha": 1.0
+  },
+  {
+   "name": "ZF_G_Bark",
+   "color": "#4a3424",
+   "metallic": 0.0,
+   "smoothness": 0.1,
+   "emission": 0.0,
+   "alpha": 1.0
+  },
+  {
+   "name": "ZF_G_Cladding",
+   "color": "#26282c",
+   "metallic": 0.2,
+   "smoothness": 0.45,
+   "emission": 0.0,
+   "alpha": 1.0
+  },
+  {
+   "name": "ZF_G_Concrete",
+   "color": "#9a9993",
+   "metallic": 0.0,
+   "smoothness": 0.15,
+   "emission": 0.0,
+   "alpha": 1.0
+  },
+  {
+   "name": "ZF_G_Concrete_Dark",
+   "color": "#5d5d5a",
+   "metallic": 0.0,
+   "smoothness": 0.15,
+   "emission": 0.0,
+   "alpha": 1.0
+  },
+  {
+   "name": "ZF_G_Floor",
+   "color": "#7a7c80",
+   "metallic": 0.0,
+   "smoothness": 0.78,
+   "emission": 0.0,
+   "alpha": 1.0
+  },
+  {
+   "name": "ZF_G_Glass",
+   "color": "#a9c4d4",
+   "metallic": 0.0,
+   "smoothness": 0.98,
+   "emission": 0.0,
+   "alpha": 0.22
+  },
+  {
+   "name": "ZF_G_Grass",
+   "color": "#3d6b2e",
+   "metallic": 0.0,
+   "smoothness": 0.1,
+   "emission": 0.0,
+   "alpha": 1.0
+  },
+  {
+   "name": "ZF_G_Green_Dark",
+   "color": "#24402c",
+   "metallic": 0.3,
+   "smoothness": 0.4,
+   "emission": 0.0,
+   "alpha": 1.0
+  },
+  {
+   "name": "ZF_G_Hedge",
+   "color": "#2c5a2c",
+   "metallic": 0.0,
+   "smoothness": 0.15,
+   "emission": 0.0,
+   "alpha": 1.0
+  },
+  {
+   "name": "ZF_G_LED",
+   "color": "#fff4e0",
+   "metallic": 0.0,
+   "smoothness": 0.7,
+   "emission": 6.0,
+   "alpha": 1.0
+  },
+  {
+   "name": "ZF_G_LED_Cool",
+   "color": "#e8f0ff",
+   "metallic": 0.0,
+   "smoothness": 0.7,
+   "emission": 5.0,
+   "alpha": 1.0
+  },
+  {
+   "name": "ZF_G_Leather",
+   "color": "#1b1b1d",
+   "metallic": 0.0,
+   "smoothness": 0.55,
+   "emission": 0.0,
+   "alpha": 1.0
+  },
+  {
+   "name": "ZF_G_Leather_Tan",
+   "color": "#8c5a33",
+   "metallic": 0.0,
+   "smoothness": 0.5,
+   "emission": 0.0,
+   "alpha": 1.0
+  },
+  {
+   "name": "ZF_G_Leaves",
+   "color": "#2f6b34",
+   "metallic": 0.0,
+   "smoothness": 0.2,
+   "emission": 0.0,
+   "alpha": 1.0
+  },
+  {
+   "name": "ZF_G_Leaves2",
+   "color": "#4f8a3a",
+   "metallic": 0.0,
+   "smoothness": 0.2,
+   "emission": 0.0,
+   "alpha": 1.0
+  },
+  {
+   "name": "ZF_G_Line",
+   "color": "#e9e6dc",
+   "metallic": 0.0,
+   "smoothness": 0.4,
+   "emission": 0.0,
+   "alpha": 1.0
+  },
+  {
+   "name": "ZF_G_Marble",
+   "color": "#e6e3dc",
+   "metallic": 0.0,
+   "smoothness": 0.85,
+   "emission": 0.0,
+   "alpha": 1.0
+  },
+  {
+   "name": "ZF_G_Metal_Black",
+   "color": "#111214",
+   "metallic": 0.8,
+   "smoothness": 0.65,
+   "emission": 0.0,
+   "alpha": 1.0
+  },
+  {
+   "name": "ZF_G_Paving",
+   "color": "#b8b2a6",
+   "metallic": 0.0,
+   "smoothness": 0.2,
+   "emission": 0.0,
+   "alpha": 1.0
+  },
+  {
+   "name": "ZF_G_Red",
+   "color": "#b5121b",
+   "metallic": 0.2,
+   "smoothness": 0.6,
+   "emission": 0.0,
+   "alpha": 1.0
+  },
+  {
+   "name": "ZF_G_Reveal",
+   "color": "#0c0d0f",
+   "metallic": 0.0,
+   "smoothness": 0.3,
+   "emission": 0.0,
+   "alpha": 1.0
+  },
+  {
+   "name": "ZF_G_Rock",
+   "color": "#6e6a63",
+   "metallic": 0.0,
+   "smoothness": 0.05,
+   "emission": 0.0,
+   "alpha": 1.0
+  },
+  {
+   "name": "ZF_G_Rug",
+   "color": "#3b3f46",
+   "metallic": 0.0,
+   "smoothness": 0.0,
+   "emission": 0.0,
+   "alpha": 1.0
+  },
+  {
+   "name": "ZF_G_Screen",
+   "color": "#0a0f18",
+   "metallic": 0.0,
+   "smoothness": 0.9,
+   "emission": 0.6,
+   "alpha": 1.0
+  },
+  {
+   "name": "ZF_G_Soil",
+   "color": "#2e241c",
+   "metallic": 0.0,
+   "smoothness": 0.0,
+   "emission": 0.0,
+   "alpha": 1.0
+  },
+  {
+   "name": "ZF_G_Solar",
+   "color": "#18263f",
+   "metallic": 0.4,
+   "smoothness": 0.85,
+   "emission": 0.0,
+   "alpha": 1.0
+  },
+  {
+   "name": "ZF_G_Steel",
+   "color": "#8e9298",
+   "metallic": 1.0,
+   "smoothness": 0.7,
+   "emission": 0.0,
+   "alpha": 1.0
+  },
+  {
+   "name": "ZF_G_Wall_Int",
+   "color": "#d9d9d6",
+   "metallic": 0.0,
+   "smoothness": 0.3,
+   "emission": 0.0,
+   "alpha": 1.0
+  },
+  {
+   "name": "ZF_G_Wood",
+   "color": "#8a5a34",
+   "metallic": 0.0,
+   "smoothness": 0.4,
+   "emission": 0.0,
+   "alpha": 1.0
+  },
+  {
+   "name": "ZF_G_Yellow",
+   "color": "#e0b000",
+   "metallic": 0.1,
+   "smoothness": 0.5,
+   "emission": 0.0,
+   "alpha": 1.0
+  },
+  {
+   "name": "ZF_Glass",
+   "color": "#0b1118",
+   "metallic": 0.0,
+   "smoothness": 0.97,
+   "emission": 0.0,
+   "alpha": 0.86
+  },
+  {
+   "name": "ZF_Interior_Black",
+   "color": "#141416",
+   "metallic": 0.0,
+   "smoothness": 0.3,
+   "emission": 0.0,
+   "alpha": 1.0
+  },
+  {
+   "name": "ZF_Interior_Cream",
+   "color": "#d9cdb4",
+   "metallic": 0.0,
+   "smoothness": 0.4,
+   "emission": 0.0,
+   "alpha": 1.0
+  },
+  {
+   "name": "ZF_Interior_Red",
+   "color": "#7d1418",
+   "metallic": 0.0,
+   "smoothness": 0.4,
+   "emission": 0.0,
+   "alpha": 1.0
+  },
+  {
+   "name": "ZF_Interior_Tan",
+   "color": "#a06a3c",
+   "metallic": 0.0,
+   "smoothness": 0.4,
+   "emission": 0.0,
+   "alpha": 1.0
+  },
+  {
+   "name": "ZF_Light_Head",
+   "color": "#dfe9f5",
+   "metallic": 0.0,
+   "smoothness": 0.85,
+   "emission": 1.2,
+   "alpha": 1.0
+  },
+  {
+   "name": "ZF_Light_Housing",
+   "color": "#1a1c20",
+   "metallic": 0.6,
+   "smoothness": 0.75,
+   "emission": 0.0,
+   "alpha": 1.0
+  },
+  {
+   "name": "ZF_Light_Tail",
+   "color": "#d0101a",
+   "metallic": 0.0,
+   "smoothness": 0.8,
+   "emission": 1.4,
+   "alpha": 1.0
+  },
+  {
+   "name": "ZF_Paint_Azure",
+   "color": "#0e63c4",
+   "metallic": 0.35,
+   "smoothness": 0.7,
+   "emission": 0.0,
+   "alpha": 1.0
+  },
+  {
+   "name": "ZF_Paint_Bronze",
+   "color": "#6b4a2b",
+   "metallic": 0.35,
+   "smoothness": 0.7,
+   "emission": 0.0,
+   "alpha": 1.0
+  },
+  {
+   "name": "ZF_Paint_Burgundy",
+   "color": "#4a0d1c",
+   "metallic": 0.35,
+   "smoothness": 0.7,
+   "emission": 0.0,
+   "alpha": 1.0
+  },
+  {
+   "name": "ZF_Paint_Champagne",
+   "color": "#b9a07a",
+   "metallic": 0.35,
+   "smoothness": 0.7,
+   "emission": 0.0,
+   "alpha": 1.0
+  },
+  {
+   "name": "ZF_Paint_Copper",
+   "color": "#a3522a",
+   "metallic": 0.35,
+   "smoothness": 0.7,
+   "emission": 0.0,
+   "alpha": 1.0
+  },
+  {
+   "name": "ZF_Paint_Crimson",
+   "color": "#6e0c12",
+   "metallic": 0.35,
+   "smoothness": 0.7,
+   "emission": 0.0,
+   "alpha": 1.0
+  },
+  {
+   "name": "ZF_Paint_Emerald",
+   "color": "#0f6b4a",
+   "metallic": 0.35,
+   "smoothness": 0.7,
+   "emission": 0.0,
+   "alpha": 1.0
+  },
+  {
+   "name": "ZF_Paint_Graphite",
+   "color": "#3a3d43",
+   "metallic": 0.35,
+   "smoothness": 0.7,
+   "emission": 0.0,
+   "alpha": 1.0
+  },
+  {
+   "name": "ZF_Paint_Ice_Blue",
+   "color": "#8fb7d6",
+   "metallic": 0.35,
+   "smoothness": 0.7,
+   "emission": 0.0,
+   "alpha": 1.0
+  },
+  {
+   "name": "ZF_Paint_Lime",
+   "color": "#7fc41c",
+   "metallic": 0.35,
+   "smoothness": 0.7,
+   "emission": 0.0,
+   "alpha": 1.0
+  },
+  {
+   "name": "ZF_Paint_Matte_Grey",
+   "color": "#5c5f63",
+   "metallic": 0.0,
+   "smoothness": 0.45,
+   "emission": 0.0,
+   "alpha": 1.0
+  },
+  {
+   "name": "ZF_Paint_Midnight",
+   "color": "#0b1838",
+   "metallic": 0.35,
+   "smoothness": 0.7,
+   "emission": 0.0,
+   "alpha": 1.0
+  },
+  {
+   "name": "ZF_Paint_Navy",
+   "color": "#13254f",
+   "metallic": 0.35,
+   "smoothness": 0.7,
+   "emission": 0.0,
+   "alpha": 1.0
+  },
+  {
+   "name": "ZF_Paint_Onyx",
+   "color": "#0b0b0d",
+   "metallic": 0.35,
+   "smoothness": 0.7,
+   "emission": 0.0,
+   "alpha": 1.0
+  },
+  {
+   "name": "ZF_Paint_Pearl_White",
+   "color": "#eeeeea",
+   "metallic": 0.0,
+   "smoothness": 0.7,
+   "emission": 0.0,
+   "alpha": 1.0
+  },
+  {
+   "name": "ZF_Paint_Racing_Green",
+   "color": "#0c3b26",
+   "metallic": 0.35,
+   "smoothness": 0.7,
+   "emission": 0.0,
+   "alpha": 1.0
+  },
+  {
+   "name": "ZF_Paint_Rosso",
+   "color": "#b80f14",
+   "metallic": 0.35,
+   "smoothness": 0.7,
+   "emission": 0.0,
+   "alpha": 1.0
+  },
+  {
+   "name": "ZF_Paint_Sand",
+   "color": "#c9b48c",
+   "metallic": 0.35,
+   "smoothness": 0.7,
+   "emission": 0.0,
+   "alpha": 1.0
+  },
+  {
+   "name": "ZF_Paint_Silver",
+   "color": "#a9adb3",
+   "metallic": 0.35,
+   "smoothness": 0.7,
+   "emission": 0.0,
+   "alpha": 1.0
+  },
+  {
+   "name": "ZF_Paint_Sunburst",
+   "color": "#f2b705",
+   "metallic": 0.35,
+   "smoothness": 0.7,
+   "emission": 0.0,
+   "alpha": 1.0
+  },
+  {
+   "name": "ZF_Paint_Tangerine",
+   "color": "#e8590c",
+   "metallic": 0.35,
+   "smoothness": 0.7,
+   "emission": 0.0,
+   "alpha": 1.0
+  },
+  {
+   "name": "ZF_Paint_Teal",
+   "color": "#0d6f78",
+   "metallic": 0.35,
+   "smoothness": 0.7,
+   "emission": 0.0,
+   "alpha": 1.0
+  },
+  {
+   "name": "ZF_Paint_Violet",
+   "color": "#4a1f7a",
+   "metallic": 0.35,
+   "smoothness": 0.7,
+   "emission": 0.0,
+   "alpha": 1.0
+  },
+  {
+   "name": "ZF_Plate",
+   "color": "#e9e9e4",
+   "metallic": 0.0,
+   "smoothness": 0.5,
+   "emission": 0.0,
+   "alpha": 1.0
+  },
+  {
+   "name": "ZF_Rim_Black",
+   "color": "#15161a",
+   "metallic": 1.0,
+   "smoothness": 0.65,
+   "emission": 0.0,
+   "alpha": 1.0
+  },
+  {
+   "name": "ZF_Rim_Gold",
+   "color": "#a8843f",
+   "metallic": 1.0,
+   "smoothness": 0.72,
+   "emission": 0.0,
+   "alpha": 1.0
+  },
+  {
+   "name": "ZF_Rim_Gunmetal",
+   "color": "#4a4d55",
+   "metallic": 1.0,
+   "smoothness": 0.7,
+   "emission": 0.0,
+   "alpha": 1.0
+  },
+  {
+   "name": "ZF_Rim_Silver",
+   "color": "#b9bcc2",
+   "metallic": 1.0,
+   "smoothness": 0.75,
+   "emission": 0.0,
+   "alpha": 1.0
+  },
+  {
+   "name": "ZF_Rubber",
+   "color": "#0a0a0b",
+   "metallic": 0.0,
+   "smoothness": 0.15,
+   "emission": 0.0,
+   "alpha": 1.0
+  },
+  {
+   "name": "ZF_Trim_Black",
+   "color": "#0d0d0f",
+   "metallic": 0.0,
+   "smoothness": 0.45,
+   "emission": 0.0,
+   "alpha": 1.0
+  }
+ ]
+}

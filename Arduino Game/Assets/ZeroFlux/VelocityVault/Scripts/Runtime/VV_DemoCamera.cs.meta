@@ -1,0 +1,18 @@
+fileFormatVersion: 2
+guid: ab338ecc328017d3bd9d1269edff0e75
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences: []
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 433348
+  packageName: Velocity Vault - Free Low Poly Car Pack
+  packageVersion: 1.0
+  assetPath: Assets/ZeroFlux/VelocityVault/Scripts/Runtime/VV_DemoCamera.cs
+  uploadId: 1057636

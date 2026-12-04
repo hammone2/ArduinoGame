@@ -1,0 +1,18 @@
+fileFormatVersion: 2
+guid: 1d6c270ad35559d29f5651d9084eab73
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences: []
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 433348
+  packageName: Velocity Vault - Free Low Poly Car Pack
+  packageVersion: 1.0
+  assetPath: Assets/ZeroFlux/VelocityVault/Scripts/Editor/VV_ImportSettings.cs
+  uploadId: 1057636
